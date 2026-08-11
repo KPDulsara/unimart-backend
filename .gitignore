@@ -1,0 +1,29 @@
+# Maven Target Folder
+target/
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# IntelliJ IDEA Project Files
+.idea/
+*.iml
+*.iws
+
+# Eclipse Project Files
+.classpath
+.project
+.settings/
+
+# Visual Studio Code Files
+.vscode/
+
+# Local Environment Variables
+.env
+.env.local
+
+# OS Metadata
+.DS_Store
+Thumbs.db
